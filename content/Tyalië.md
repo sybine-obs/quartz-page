@@ -54,6 +54,7 @@ https://www.tecendil.com/?q=tyalie
 | [Erevan Ilesere](https://forgottenrealms.fandom.com/wiki/Erevan_Ilesere)           | Chaotic Neutral | Mischief, change | Trickery | Asymmetrical starburst |
 | [Rillifane Rallathil](https://forgottenrealms.fandom.com/wiki/Rillifane_Rallathil) | Chaotic Good | Nature, beasts, the seasons | Nature           | Oak |
 | [Araleth Letheranil](https://forgottenrealms.fandom.com/wiki/Araleth_Letheranil)   | Chaotic Good | Light, stars, revelations | Knowledge, Light | Shaft of light |
+
 Holiday reference links:
 https://adnd2e.fandom.com/wiki/Elven\_Holy\_Days\_(CBE)
 https://www.dragonsneck.com/wiki/Festivals-Holidays-in-the-Calendar-of-Harptos
