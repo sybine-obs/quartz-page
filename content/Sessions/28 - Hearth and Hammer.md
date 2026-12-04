@@ -15,7 +15,7 @@ tags:
 ## The last day's walk
 
 <span style="font-style:italic;font-weight:bold" data-calendar="Faerun Calendar" data-date="1502-Hammer-30" data-name="Return to Snowmantle" data-category="Character Journal">⨳</span>
-![[OldHuntersCabin.png#edge|lp right circle wsmall]]We woke up with our party and the Goliaths encamped around the old hunter's cabin. We had dug up the cached food and added it to the sledges already filled with the many elk and frost had bitten hard, freezing the hides stretched over the bounty into a stiff sheet. The Goliaths rose stiffly, still showing signs of their captivity in the caves. But they were here, alive, and moving.
+![[OldHuntersCabin.png#edge|lp right circle hsmall]]We woke up with our party and the Goliaths encamped around the old hunter's cabin. We had dug up the cached food and added it to the sledges already filled with the many elk and frost had bitten hard, freezing the hides stretched over the bounty into a stiff sheet. The Goliaths rose stiffly, still showing signs of their captivity in the caves. But they were here, alive, and moving.
 
 As we strode away from the shack, the Goliaths slowly picked up a marching song, their deep voices reverberating out into the winter quiet. Berrus picked it up, to only a moderate degree of success, and Hank spun out bits of illusion that drummed the beat, hopping along the line of our march.
 
@@ -51,22 +51,21 @@ That evening, we gathered beneath the boughs of the oak. Jorana spoke the names 
 And then Heswyn took up the thread, circling the cairn seven times and to the gathering he spoke:
 
 > [!important|color-red background-yellow] Remembering
->
-> <p style="margin:10 0 0 0">At the rising sun and at its going down, at the blowing of the wind and in the chill of the winter,</p> 
-> <p style="font-style:italic;margin:0 0 0 50">we remember them.</p>
-> <p style="margin:0 0 0 0">At the opening of the buds and in the rebirth of spring, at the blueness of the sky, and in the warmth of summer, </p>
-> <p style="font-style:italic;margin:0 0 0 50">we remember them.</p>
-> <p style="margin:0 0 0 0">At the rushing of the leaves and in the beauty of the autumn. At the beginning of the year, and when it ends, </p>
-> <p style="font-style:italic;margin:0 0 0 50">we remember them. </p>
-> <p style="margin:0 0 0 0">As long as we live, they too will live, for they are now a part of us.</p>
-> <p style="margin:10 0 0 0">We are weary and in need of strength, when we are lost and sick at heart, </p>
-> <p style="font-style:italic;margin:0 0 0 50">we remember them. </p>
-> <p style="margin:0 0 0 0">When we have decisions that are difficult to make, when we have joy we crave to share, </p>
-> <p style="font-style:italic;margin:0 0 0 50">we remember them. </p>
-> <p style="margin:0 0 0 0">When we have achievements that are based on theirs,</p>
-> <p style="font-style:italic;margin:0 0 0 50">we remember them.</p>
-> <p style="margin:0 0 0 0">For as long as we live, they too will live, for they are now a part of us, </p>
-> <p style="font-style:italic;margin:0 0 0 50">as we remember them.</p>
+> At the rising sun and at its going down, at the blowing of the wind and in the chill of the winter,
+> _-- we remember them._
+> At the opening of the buds and in the rebirth of spring, at the blueness of the sky, and in the warmth of summer,
+> _-- we remember them._
+> At the rushing of the leaves and in the beauty of the autumn. At the beginning of the year, and when it ends,
+> _-- we remember them._
+> As long as we live, they too will live, for they are now a part of us.
+> We are weary and in need of strength, when we are lost and sick at heart,
+> _-- we remember them._
+> When we have decisions that are difficult to make, when we have joy we crave to share,
+> _-- we remember them._
+> When we have achievements that are based on theirs,
+> _-- we remember them._
+> For as long as we live, they too will live, for they are now a part of us,
+> _-- as we remember them._
 
 As Heswyn finished the sun touched the horizon bleeding brilliant colors across the sky and opposite the moon lifted her full bright face into the darkening twilight. The Goliaths all turned as one and walked away from the oak, going only far enough to gather up a stone, each, and return it to the cairn. But then, again, they went out and returned to place a stone upon the graves of those Snowmantle had lost.
 
