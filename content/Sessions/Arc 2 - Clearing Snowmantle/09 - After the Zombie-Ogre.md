@@ -143,7 +143,7 @@ She sends us to Ellowyn Thornwhisper with a warning --
 
 We return to the camp and sleep.
 
-<span data-calendar="Faerun Calendar" data-date="1501-Mar-27" data-name="Snowmantle Day 2" data-category="Character Journal"></span>
+<span data-calendar="Faerun Calendar" data-date="1501-Mar-27" data-name="Snowmantle Day 2" data-category="Character Journal">⨳</span>
 Howling wind - sky is clear
 Light dusting of snow on everything
 

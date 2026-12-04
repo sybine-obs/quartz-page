@@ -15,7 +15,7 @@ tags:
 
 ## Shelter and rest
 
-<span style="font-style:italic;font-weight:bold" data-calendar="Faerun Calendar" data-date="1502-Hammer-22" data-name="Determining the way back to Snowmantle" data-category="Character Journal">~</span>
+<span style="font-style:italic;font-weight:bold" data-calendar="Faerun Calendar" data-date="1502-Hammer-22" data-name="Determining the way back to Snowmantle" data-category="Character Journal">⨳</span>
 The sun rose with our party and the Goliaths gathered on the crest of the hill just south of where the Giants and Ogres laired. We considered our options of how to return with so many exhausted and hungry people with us. In the distance to the south and east, we could see the signs of a structure that might provide shelter for us to rest and also placed us in easy reach of the herd of winter elk we had seen signs of on our way here.
 It was a unanimous decision for us to gamble on both shelter and food in one destination. After that, we could turn our path further south past the cache of food we'd left behind and on to Snowmantle.
 
@@ -25,7 +25,7 @@ We could not quite make it to the shelter before nightfall and we circled up to 
 
 ## Finding the temple
 
-<span style="font-style:italic;font-weight:bold" data-calendar="Faerun Calendar" data-date="1502-Hammer-23" data-name="The Temple and the Elk Herd" data-category="Character Journal">~</span>
+<span style="font-style:italic;font-weight:bold" data-calendar="Faerun Calendar" data-date="1502-Hammer-23" data-name="The Temple and the Elk Herd" data-category="Character Journal">⨳</span>
 ![[Images/Misc/TempleOfDeneir.png#edge|cover circle left hsmall lp]]We approached the structure. The area in front of it was filled with a small lake or wide stream, frozen nearly solid. The walls were old and worn, and the building looked to have seen better days, but it was not entirely decrepit. We split up -- Berrus, Doran and Heswyn began to scout the ruins, looking for signs of active magic. Bracken and Tinker flew along with.
 There was writing on the door. Hank watched through Tinker's eyes and tried to decipher the writings. Berrus approached the door, and words formed before him in the air. We tried again, and through trial-and-error found they would reappear again after a time when someone approached, but the words were different.
 
@@ -87,7 +87,7 @@ The glyphs were now inactive until we reset the small vault they had concealed. 
 
 ## Spending the day -- hunting and (information) gathering
 
-We settled in as best we were able, making the space warm and safe, securing most of the Goliaths there. We took those that were strong enough to hunt to the south, sharing out what weapons we had among us. While we did not find the main herd, we were able to fell nine elk. The Goliaths were able to help us return them to the temple to feed all our people for several days.
+We settled in as best we were able, making the space warm and safe, securing most of the Goliaths there. We took those that were strong enough to hunt to the south, sharing out what weapons we had among us. While we did not find the main herd, we were able to fell _(twenty)_ nine elk. The Goliaths were able to help us return them to the temple to feed all our people for several days.
 
 While some of us hunted, Hank further explored the temple and Phelan spoke with the Goliaths. Heswyn provided wood for the fires. Hank eventually returned to the upper chamber and began to look for the key to the spell circle -- a word that was missing from each of the five texts stored there.
 
@@ -121,7 +121,7 @@ The day drew to a close as the hunting party returned with their bounty and ever
 
 ## Closing the Circle
 
-<span style="font-style:italic;font-weight:bold" data-calendar="Faerun Calendar" data-date="1502-Hammer-24" data-name="The missing word - Silence" data-category="Character Journal">~</span>
+<span style="font-style:italic;font-weight:bold" data-calendar="Faerun Calendar" data-date="1502-Hammer-24" data-name="The missing word - Silence" data-category="Character Journal">⨳</span>
 
 In the morning, Hank returned to the circle and activated it again with the intention of completing the spellwork. He gave it the final word: Silence.
 The magic pooled within the circle, awakening the latent energies that had been stored in Hank's pipe, and leaving behind a piece of knowledge as if he had read an item unwritten:
@@ -134,6 +134,6 @@ The magic pooled within the circle, awakening the latent energies that had been 
 
 As Hank finished with the circle, we gathered the Goliaths, ourselves, and the food on makeshift travois, and turned towards Snowmantle. We would pick up our remaining cache of food on the way. Soon, we would see how the settlement had fared in our unexpectedly long absence.
 
-<span style="font-style:italic;font-weight:bold" data-calendar="Faerun Calendar" data-date="1502-Hammer-24" data-end="1502-Hammer-29" data-name="The Return Trek to Snowmantle" data-category="Character Journal">~</span>  _(Six days will pass on the return to Snowmantle, and we will pick up there in the next session)_
+<span style="font-style:italic;font-weight:bold" data-calendar="Faerun Calendar" data-date="1502-Hammer-24" data-end="1502-Hammer-29" data-name="The Return Trek to Snowmantle" data-category="Character Journal">⨳</span>  _(Six days will pass on the return to Snowmantle, and we will pick up there in the next session)_
 
-[[28 - Next Session]]
+[[28 - Hearth and Hammer]]

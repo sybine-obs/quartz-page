@@ -13,7 +13,7 @@ tags:
 
 # A necessary detour
 
-<span data-calendar="Faerun Calendar" data-date="1501-Mar-17" data-name="Tracking Lila" data-category="Character Journal"></span>
+<span data-calendar="Faerun Calendar" data-date="1501-Mar-17" data-name="Tracking Lila" data-category="Character Journal">⨳</span>
 
 We begin in the aftermath of the landslide, having successfully dug out Jerana and a few others. The road is still blocked and two wagons mired in the rock.
 

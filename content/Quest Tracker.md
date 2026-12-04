@@ -48,17 +48,21 @@ publish: true
 >   - [ ] Get the forge in order
 > - [ ] Winter survival
 >   - [x] Snowshoes to enable better travel
->   - [ ] Food
+>   - [x] Food
 >     - [x] Clear out the Winter Wolves
->     - [ ] Find more sources of food
+>     - [x] Find more sources of food
 >   - [ ] Wood for fires
 > - [ ] Goliaths to the Northeast
->   - [ ] Food on the way
->     - [ ] Foraging
+>   - [x] Food on the way
+>     - [x] Foraging
 >     - [x] Dire Wolves
 >   - [x] Decide to move forward or return to Snowmantle
->     - [ ] Found the Goliaths -- Get them out (?!? !!)
+>     - [x] Found the Goliaths --
+>     - [x] Get them out (?!? !!)
 > - [ ] Keep an eye out for signs of Elara and Flinn
+> - [ ] Iron for trading in the spring
+>   - [ ] Get the quarry up and running
+>   - [ ] Set up the forge for refining ore
 
 > [!tip|color-red background-yellow] Other Quests
 >

@@ -36,7 +36,7 @@ title: Heirs of the Forgotten Dale
 
 - [[CyLynk's Homebrew Rules.pdf]]
 - [[Hexcrawl Rules Guide.pdf]]
-- [[Settlers of Snowmantle.pdf]]
+- [[settlers_full.pdf|Settlers of Snowmantle]]
 
 # External Links
 

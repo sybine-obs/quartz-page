@@ -8,7 +8,7 @@ tags:
 
 # Snowmantle awaits
 
-<span data-calendar="Faerun Calendar" data-date="1501-Mar-26" data-name="Entering Snowmantle" data-category="Character Journal"></span>
+<span data-calendar="Faerun Calendar" data-date="1501-Mar-26" data-name="Entering Snowmantle" data-category="Character Journal">⨳</span>
 
 ![[Images/Travel Maps/Map - Daggerdale Road 7.png|300]]
 mildly rainy

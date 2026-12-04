@@ -44,5 +44,5 @@ title: All Sessions
 > |   November 3 | [[25 - Caverns and Ogres and Giants, OH MY!]] | 20 Hammer (night) |
 > |  November 10 | [[26 - The Better Part of Valor]]             | 20-21 Hammer      |
 > |  November 17 | [[27 - The Sound of Silence]]                 | 22-29 Hammer      |
-> |   December 1 | [[28 - Next Session]]                         |                   |
+> |   December 1 | [[28 - Hearth and Hammer]]                         |                   |
 > |              |                                               |                   |

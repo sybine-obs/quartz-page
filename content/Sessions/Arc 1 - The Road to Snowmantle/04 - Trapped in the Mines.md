@@ -8,7 +8,7 @@ tags:
 
 # Searching for a new way forward
 
-<span data-calendar="Faerun Calendar" data-date="1501-Mar-17" data-name="Trapped in the Mines" data-category="Character Journal"></span>
+<span data-calendar="Faerun Calendar" data-date="1501-Mar-17" data-name="Trapped in the Mines" data-category="Character Journal">⨳</span>
 
 Starting in the midst of a short rest in the mines
 Perception check - Tyalië and Berrus can hear someone coming down the hall

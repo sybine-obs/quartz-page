@@ -10,7 +10,7 @@ tags:
 
 ## Willowbrook is under attack!
 
-<span data-calendar="Faerun Calendar" data-date="1501-Mar-21" data-name="Road to Willowbrook" data-category="Character Journal"></span>
+<span data-calendar="Faerun Calendar" data-date="1501-Mar-21" data-name="Road to Willowbrook" data-category="Character Journal">⨳</span>
 
 > [!abstract|background-yellow color-red] DM RECAP
 >

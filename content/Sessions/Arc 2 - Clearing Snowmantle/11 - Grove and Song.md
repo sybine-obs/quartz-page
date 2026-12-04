@@ -36,7 +36,7 @@ As we walked out, we found the grove had a gentle peace that had been missing on
 > _And you have done what I could not._
 > _You cleansed the font and have taken back what was stolen. The oak father and the leaf lord have not abandoned this place after all._
 
-LONG REST under the Great Oak <span data-calendar="Faerun Calendar" data-date="1501-Mar-28" data-name="Repairing Snowmantle" data-category="Character Journal"></span>
+LONG REST under the Great Oak <span data-calendar="Faerun Calendar" data-date="1501-Mar-28" data-name="Repairing Snowmantle" data-category="Character Journal">⨳</span>
 
 ## A day to rest and repair
 
@@ -52,7 +52,7 @@ Berrus - spending time in contemplation of the corruption, imbalances and how th
 Brendor - talks to Durin, he can help us with a new and deep magic, but we need to re-found a forge
 Phelan - maps the area, time with Old Thom Kettlefish and the kids, and collecting stories
 
-SHORT REST in in camp with the caravan <span data-calendar="Faerun Calendar" data-date="1501-Mar-29" data-name="Singing Lirael to Rest" data-category="Character Journal"></span>
+SHORT REST in in camp with the caravan <span data-calendar="Faerun Calendar" data-date="1501-Mar-29" data-name="Singing Lirael to Rest" data-category="Character Journal">⨳</span>
 
 ## Singing Lirael to Rest
 

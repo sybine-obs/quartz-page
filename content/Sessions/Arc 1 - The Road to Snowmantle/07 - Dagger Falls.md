@@ -8,7 +8,7 @@ tags:
 
 # After the attack on Willowbrook
 
-Willowbrook is in dire straits after having been attacked by werewolves! <span data-calendar="Faerun Calendar" data-date="1501-Mar-21" data-name="Willowbrook-after the attack" data-category="Character Journal"></span>
+Willowbrook is in dire straits after having been attacked by werewolves! <span data-calendar="Faerun Calendar" data-date="1501-Mar-21" data-name="Willowbrook-after the attack" data-category="Character Journal">⨳</span>
 
 > [!note|color-red background-yellow] Road by Willowbrook
 > ![[Images/Travel Maps/Map - Daggerdale Road 4.png|333]]
@@ -86,7 +86,7 @@ Another interesting place in town: Shrine of the Hunt - Malar
 
 ## Dagger Falls
 
-<span data-calendar="Faerun Calendar" data-date="1501-Mar-22" data-name="Dagger Falls" data-category="Character Journal"></span>
+<span data-calendar="Faerun Calendar" data-date="1501-Mar-22" data-name="Dagger Falls" data-category="Character Journal">⨳</span>
 
 ### the road so far
 
@@ -125,7 +125,7 @@ It's a deal, let's spit on it
 
 ## The Road North of Dagger Falls
 
-<span data-calendar="Faerun Calendar" data-date="1501-Mar-23" data-name="The Road North of Dagger Falls" data-category="Character Journal"></span>
+<span data-calendar="Faerun Calendar" data-date="1501-Mar-23" data-name="The Road North of Dagger Falls" data-category="Character Journal">⨳</span>
 ![[Images/Travel Maps/Map - Daggerdale Road 6.png|300]]
 
 We encounter a small but well organized group
@@ -137,7 +137,7 @@ We encounter a small but well organized group
 
 ## Storm sighted - Camp and break out the tarps and blankets
 
-<span data-calendar="Faerun Calendar" data-date="1501-Mar-24" data-name="Storm rolling in" data-category="Character Journal"></span>
+<span data-calendar="Faerun Calendar" data-date="1501-Mar-24" data-name="Storm rolling in" data-category="Character Journal">⨳</span>
 The caravan gets ready for a heavy blow.
 
 - Phelan's Druidcraft reveals that the storm won't break, it's all bark and no bite...
@@ -153,7 +153,7 @@ maybe a bridge over the river nearby
 
 ## Approaching Snowmantle
 
-<span data-calendar="Faerun Calendar" data-date="1501-Mar-25" data-name="COLD DAY - approaching Snowmantle" data-category="Character Journal"></span>
+<span data-calendar="Faerun Calendar" data-date="1501-Mar-25" data-name="COLD DAY - approaching Snowmantle" data-category="Character Journal">⨳</span>
 
 Day breaks bright and cold
 The party determines to go and scout out Snowmantle before the caravan continues

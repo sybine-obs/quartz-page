@@ -8,7 +8,7 @@ tags:
 
 # Sleep calls all with a heavy hand
 
-Our last night in town ends with a mysterious dream... <span data-calendar="Faerun Calendar" data-date="1501-Mar-16" data-name="Portentous Moments" data-category="Character Journal"></span>
+Our last night in town ends with a mysterious dream... <span data-calendar="Faerun Calendar" data-date="1501-Mar-16" data-name="Portentous Moments" data-category="Character Journal">⨳</span>
 
 ## As we sleep the first/last night in town..
 

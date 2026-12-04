@@ -8,7 +8,7 @@ tags:
 
 # Meeting at the Old Skull Inn
 
-We find our new heros gathering at the Old Skull Inn <span data-calendar="Faerun Calendar" data-date="1501-Mar-15" data-name="The Journey Begins" data-category="Character Journal"></span>
+We find our new heros gathering at the Old Skull Inn <span data-calendar="Faerun Calendar" data-date="1501-Mar-15" data-name="The Journey Begins" data-category="Character Journal">⨳</span>
 
 We met and enlisted with [[Jerana]] Fisher, her son, [[Torin]] Fisher and also [[Brock]] Ironarm
 

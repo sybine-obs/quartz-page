@@ -20,7 +20,7 @@ tags:
 >
 > Elowen, the dryad, survived the fall of the town but was gravely weakened. She retreated to the last remaining ancient oak of the original grove, pouring what strength she had left into protecting it. She has waited, slowly fading, for someone to come who
 
-<span data-calendar="Faerun Calendar" data-date="1501-Mar-27" data-name="Through the Grove" data-category="Character Journal"></span>
+<span data-calendar="Faerun Calendar" data-date="1501-Mar-27" data-name="Through the Grove" data-category="Character Journal">⨳</span>
 
 # Through the Fallen Grove
 

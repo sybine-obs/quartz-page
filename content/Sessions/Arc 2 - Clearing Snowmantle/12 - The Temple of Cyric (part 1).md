@@ -9,7 +9,7 @@ tags:
 > [!important|color-red background-yellow] Things to remember...
 > Don't forget BURN THE BOOK
 
-<span data-calendar="Faerun Calendar" data-date="1501-Mar-29" data-name="Clearing the temple of Cyric" data-category="Character Journal"></span>
+<span data-calendar="Faerun Calendar" data-date="1501-Mar-29" data-name="Clearing the temple of Cyric" data-category="Character Journal">⨳</span>
 
 # The Temple of Cyric
 
